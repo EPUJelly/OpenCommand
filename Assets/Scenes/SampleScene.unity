@@ -1270,6 +1270,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1695123681}
+  - component: {fileID: 1695123682}
   m_Layer: 0
   m_Name: ResourceManager
   m_TagString: Untagged
@@ -1292,6 +1293,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1695123682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1695123680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f4ca783efb3f134581483b59df9e5f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceManager
+  parts: 0
+  energy: 0
+  startParts: 5
+  startEnergy: 10
+  partsLimit: 32
+  energyLimit: 128
+  partsText: {fileID: 813588786}
 --- !u!1001 &4033957463272742368
 PrefabInstance:
   m_ObjectHideFlags: 0
